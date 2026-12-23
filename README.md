@@ -31,6 +31,7 @@
 | --- | --- |
 | [蓝桥杯单片机实验台](https://lanqiao-mcu-lab.netlify.app/) | 网页版 CT107D，直接跑 Keil 编译出的 HEX |
 | [蓝桥杯嵌入式实验台](https://lanqiao-embedded-lab.netlify.app/) | 网页版 CT117E-M4，直接跑 ELF / HEX |
+| [蓝桥杯 FPGA 实验台](https://lanqiao-fpga-lab.netlify.app/) | 网页版 CT137A，载入 Quartus 的 .vo 网表，内置 18 讲实验与波形分析 |
 | [Timing Studio](https://timing-studio.netlify.app/) | 画论文里用的数字时序图 |
 
 ## `03` 嵌入式与电子工程
